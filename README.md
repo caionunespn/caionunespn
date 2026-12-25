@@ -4,7 +4,7 @@
 </picture>
 
 <p><samp>
-  Full-stack developer at <b>Solar Coca-Cola</b>, master's in Computer Science from UFC 🇧🇷<br>
+  React Native developer at <b>Solar Coca-Cola</b>, master's in Computer Science from UFC 🇧🇷<br>
   Web and mobile by day, games and fan projects by night
 </samp></p>
 
