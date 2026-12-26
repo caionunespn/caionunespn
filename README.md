@@ -9,10 +9,12 @@
 </samp></p>
 
 <p>
+  <a href="https://github.com/caionunespn/doca"><img src="assets/card-doca-en.webp" width="49%" alt="Doca: A glass dock that replaces the Windows 11 taskbar, with a launchpad and panel. Rust · Windows 11"></a>
+  <a href="https://github.com/caionunespn/bloodify"><img src="assets/card-bloodify-en.webp" width="49%" alt="Bloodify: A music app built in Blood Native and in React Native, to compare both. Blood Native · React Native · Expo"></a>
+  <a href="https://bestiario-ux.pages.dev/"><img src="assets/card-bestiario-en.webp" width="49%" alt="Bestiário UX: Interactive catalog of 116 UX evaluation instruments. Svelte · TypeScript"></a>
   <a href="https://caionunespn.github.io/catapulta/"><img src="assets/card-catapulta-en.webp" width="49%" alt="Catapulta: Trade, build and raid your friends in an online board game for 2 to 4 players. JavaScript · SVG · Firebase"></a>
   <a href="https://caionunespn.github.io/demol-web/"><img src="assets/card-demol-en.webp" width="49%" alt="DEMOL: Reads the sigils from Ordem Paranormal in a photo. The model runs on the phone. React Native · Expo · YOLO"></a>
   <a href="https://github.com/caionunespn/thunder-user-guide"><img src="assets/card-thunder-en.webp" width="49%" alt="Thunder: Desktop guide for designing music visualizations that communicate emotion. Electron · React · TypeScript"></a>
-  <a href="https://bestiario-ux.pages.dev/"><img src="assets/card-bestiario-en.webp" width="49%" alt="Bestiário UX: Interactive catalog of 116 UX evaluation instruments. Svelte · TypeScript"></a>
 </p>
 
 <p><samp>
@@ -21,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/tech-light.svg">
-  <img src="assets/tech-dark.svg" height="38" alt="TypeScript, React, React Native, Next.js, Svelte, Node.js, Flutter, Python, Django, PostgreSQL, Firebase">
+  <img src="assets/tech-dark.svg" height="38" alt="TypeScript, React, React Native, Next.js, Svelte, Node.js, Flutter, Python, Django, PostgreSQL, Firebase, Rust">
 </picture>
 
 <p><samp>

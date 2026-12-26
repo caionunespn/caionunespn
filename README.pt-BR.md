@@ -9,10 +9,12 @@
 </samp></p>
 
 <p>
+  <a href="https://github.com/caionunespn/doca"><img src="assets/card-doca-pt.webp" width="49%" alt="Doca: Dock de vidro que troca a barra de tarefas do Windows 11, com launchpad e painel. Rust · Windows 11"></a>
+  <a href="https://github.com/caionunespn/bloodify"><img src="assets/card-bloodify-pt.webp" width="49%" alt="Bloodify: App de música feito em Blood Native e em React Native, para comparar os dois. Blood Native · React Native · Expo"></a>
+  <a href="https://bestiario-ux.pages.dev/"><img src="assets/card-bestiario-pt.webp" width="49%" alt="Bestiário UX: Catálogo interativo de 116 instrumentos de avaliação de UX. Svelte · TypeScript"></a>
   <a href="https://caionunespn.github.io/catapulta/"><img src="assets/card-catapulta-pt.webp" width="49%" alt="Catapulta: Troque, construa e saqueie os amigos num jogo de tabuleiro online para 2 a 4 pessoas. JavaScript · SVG · Firebase"></a>
   <a href="https://caionunespn.github.io/demol-web/"><img src="assets/card-demol-pt.webp" width="49%" alt="DEMOL: Lê os sigilos de Ordem Paranormal numa foto. O modelo roda no próprio celular. React Native · Expo · YOLO"></a>
   <a href="https://github.com/caionunespn/thunder-user-guide"><img src="assets/card-thunder-pt.webp" width="49%" alt="Thunder: Guia de desktop para criar visualizações musicais que comunicam emoção. Electron · React · TypeScript"></a>
-  <a href="https://bestiario-ux.pages.dev/"><img src="assets/card-bestiario-pt.webp" width="49%" alt="Bestiário UX: Catálogo interativo de 116 instrumentos de avaliação de UX. Svelte · TypeScript"></a>
 </p>
 
 <p><samp>
@@ -21,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/tech-light.svg">
-  <img src="assets/tech-dark.svg" height="38" alt="TypeScript, React, React Native, Next.js, Svelte, Node.js, Flutter, Python, Django, PostgreSQL, Firebase">
+  <img src="assets/tech-dark.svg" height="38" alt="TypeScript, React, React Native, Next.js, Svelte, Node.js, Flutter, Python, Django, PostgreSQL, Firebase, Rust">
 </picture>
 
 <p><samp>
