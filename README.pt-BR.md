@@ -9,6 +9,7 @@
 </samp></p>
 
 <p>
+  <a href="https://rubro-ui.pages.dev/pt/"><img src="assets/card-rubro-pt.webp" width="98.5%" alt="Rubro: Um kit de componentes para Blood Native. Um comando copia o código para o seu app, e ele passa a ser seu. Blood Native · Node.js"></a>
   <a href="https://github.com/caionunespn/doca"><img src="assets/card-doca-pt.webp" width="49%" alt="Doca: Dock de vidro que troca a barra de tarefas do Windows 11, com launchpad e painel. Rust · Windows 11"></a>
   <a href="https://github.com/caionunespn/bloodify"><img src="assets/card-bloodify-pt.webp" width="49%" alt="Bloodify: App de música feito em Blood Native e em React Native, para comparar os dois. Blood Native · React Native · Expo"></a>
   <a href="https://bestiario-ux.pages.dev/"><img src="assets/card-bestiario-pt.webp" width="49%" alt="Bestiário UX: Catálogo interativo de 116 instrumentos de avaliação de UX. Svelte · TypeScript"></a>
